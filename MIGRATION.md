@@ -1,4 +1,4 @@
-# Миграция: Claude → ChatGPT / Codex
+# Адаптация для ChatGPT и Codex
 
 Исходник: публичный FuadPsy/ai-video-skills-ru, main, снимок 01.01.2027, коммит c7646616726b37c7c0cb1dd3d7efb2c82a73c71a. Исходный GitHub-репозиторий не редактировался.
 
