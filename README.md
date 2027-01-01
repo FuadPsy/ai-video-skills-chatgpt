@@ -30,7 +30,7 @@
 
 ---
 
-**Версия для ChatGPT / Codex.** Адаптация репозитория [FuadPsy/ai-video-skills-ru](https://github.com/FuadPsy/ai-video-skills-ru) для OpenAI Agent Skills. Исходная версия Claude остаётся отдельной. Сохранены 12 авторских скилов, четыре Python-инструмента, шаблон 3D-сцены и Remotion-компонент. Добавлен 13-й, необязательный координатор полного видеопроцесса.
+**Версия для ChatGPT / Codex.** Продолжение авторского проекта [FuadPsy/ai-video-skills-ru](https://github.com/FuadPsy/ai-video-skills-ru), подготовленное в формате OpenAI Agent Skills. Сохранены 12 авторских скилов, четыре Python-инструмента, шаблон 3D-сцены и Remotion-компонент. Добавлен 13-й, необязательный координатор полного видеопроцесса.
 
 In English: A practical, mostly hand-curated collection of video production skills created by a practicing psychologist to help fellow psychologists run their channels. Adapted for ChatGPT and Codex: 12 original Russian-language skills plus an optional pipeline coordinator.
 
