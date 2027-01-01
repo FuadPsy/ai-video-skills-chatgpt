@@ -34,6 +34,31 @@
 
 In English: A practical, mostly hand-curated collection of video production skills created by a practicing psychologist to help fellow psychologists run their channels. Adapted for ChatGPT and Codex: 12 original Russian-language skills plus an optional pipeline coordinator.
 
+## Why This Project Matters — A note from the maintainer
+
+I am a practicing psychologist and the primary maintainer of this project. I did not start it as a software developer or a professional content creator. I started it because I wanted to share my knowledge of psychology, and I discovered how difficult it can be for practitioners to turn meaningful ideas into accessible videos without becoming full-time bloggers, editors, or filmmakers.
+
+I assembled most of these skills by hand for my own workflow, selecting methods, organizing instructions, experimenting with AI tools, and refining the results to suit a working psychologist's needs. The collection is now freely available under the MIT license so that colleagues and other educators can adapt it without having to repeat the same learning process from scratch.
+
+**The larger goal is to lower the technical barriers to communicating professional knowledge.** A psychologist should be able to concentrate on the meaning of a message, not spend most of their time figuring out camera angles, voice direction, generation prompts, or editing software. These skills are intended to support educational content production—not to replace professional judgment, clinical expertise, or the human voice behind the content.
+
+### Current state and future development
+
+This is an early-stage open-source project. The ChatGPT/Codex edition currently contains 13 skills, four Python helper scripts, example assets, installation instructions, and documented local tests. I am not claiming a large user base; my aim is to build a useful, maintainable resource for a community of professionals who may not have a technical background.
+
+Support through the Codex for Open Source program would help me improve the open-source project itself:
+
+- Make skill installation, discovery, and usage more reliable across ChatGPT and Codex.
+- Expand automated validation, regression tests, and cross-platform compatibility for the helper scripts.
+- Improve the documentation, examples, and reproducible workflows for non-technical users.
+- Keep integrations and instructions current as AI tools evolve, incorporate community feedback, and maintain clearly documented releases.
+
+I hope to make it easier for people whose expertise lies outside software engineering to use AI creatively and responsibly, while sharing what I learn through an open-source project others can use, improve, and build upon.
+
+— Fuad, practicing psychologist and primary maintainer ([FuadPsy](https://github.com/FuadPsy))
+
+---
+
 ## Что внутри
 
 | Скил | Назначение |
