@@ -1,0 +1,4 @@
+interface:
+  display_name: "Психология перед сном"
+  short_description: "Длинные спокойные лекции с научным фактчеком"
+  default_prompt: "Используй $psychology-before-sleep. Составь план спокойной психологической лекции."

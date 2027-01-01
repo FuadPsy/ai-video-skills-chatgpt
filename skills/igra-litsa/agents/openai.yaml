@@ -1,0 +1,4 @@
+interface:
+  display_name: "Игра лица"
+  short_description: "Актёрская партитура аватара и живого героя"
+  default_prompt: "Используй $igra-litsa. Составь партитуру взгляда, пауз и жестов."

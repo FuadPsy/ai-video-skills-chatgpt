@@ -1,0 +1,4 @@
+interface:
+  display_name: "Превиз камеры"
+  short_description: "Точная камера и расстановка через 3D-превиз"
+  default_prompt: "Используй $previz-kamery. Подготовь превиз для плавного отъезда камеры."

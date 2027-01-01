@@ -1,0 +1,4 @@
+interface:
+  display_name: "Стили для Remotion"
+  short_description: "Оригинальные визуальные направления для ролика"
+  default_prompt: "Используй $stili-opuscar. Предложи три подходящих визуальных стиля."

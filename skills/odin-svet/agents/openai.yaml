@@ -1,0 +1,4 @@
+interface:
+  display_name: "Один свет"
+  short_description: "Согласование цвета и света с эталонным кадром"
+  default_prompt: "Используй $odin-svet. Сведи цвет клипов к утверждённому эталону."

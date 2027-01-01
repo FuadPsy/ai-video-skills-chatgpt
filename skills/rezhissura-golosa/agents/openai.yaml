@@ -1,0 +1,4 @@
+interface:
+  display_name: "Режиссура голоса"
+  short_description: "Партитура, контроль дублей и точные паузы"
+  default_prompt: "Используй $rezhissura-golosa. Подготовь сценарий к озвучке в ElevenLabs."

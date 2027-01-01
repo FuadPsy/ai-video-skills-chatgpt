@@ -1,0 +1,4 @@
+interface:
+  display_name: "Реалистичное AI-видео"
+  short_description: "Раскадровка и промпты с постоянством героев"
+  default_prompt: "Используй $realistic-ai-video. Составь раскадровку и промпты для серии кадров."

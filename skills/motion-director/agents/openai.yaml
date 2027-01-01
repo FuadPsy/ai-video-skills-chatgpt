@@ -1,0 +1,4 @@
+interface:
+  display_name: "Режиссёр моушена"
+  short_description: "Выбор мира, визуального хука и художественного языка"
+  default_prompt: "Используй $motion-director. Предложи три визуальных мира для нового ролика."

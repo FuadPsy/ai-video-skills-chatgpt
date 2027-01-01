@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ракурсы говорящей головы"
+  short_description: "14 ракурсов и ритм монтажных склеек"
+  default_prompt: "Используй $talking-head-rakursy. Разбей монолог на ракурсы по смыслу."

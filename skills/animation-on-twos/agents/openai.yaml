@@ -1,0 +1,4 @@
+interface:
+  display_name: "Анимация на двойках"
+  short_description: "Ручная каденция и раздельный ритм движения"
+  default_prompt: "Используй $animation-on-twos. Подготовь промпт для 2D-анимации на двойках."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Приёмка дубля"
+  short_description: "Покадровый контроль сырого клипа и стыков"
+  default_prompt: "Используй $priemka-dublya. Проверь клип и вынеси вердикт по таймкодам."

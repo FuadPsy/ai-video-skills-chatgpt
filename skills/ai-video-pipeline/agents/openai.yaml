@@ -1,0 +1,4 @@
+interface:
+  display_name: "Производство AI-видео"
+  short_description: "Координация всех этапов видеопроизводства"
+  default_prompt: "Используй $ai-video-pipeline. Подготовь поэтапный план нового ролика от идеи до сдачи."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Разбор видео"
+  short_description: "Визуальный разбор, звук и переносимые приёмы"
+  default_prompt: "Используй $razbor-video. Разбери приложенное видео по кадрам и времени."
